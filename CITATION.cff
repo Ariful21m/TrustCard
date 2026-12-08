@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use TrustCard in your research, please cite it as below."
+title: "TrustCard Clinical: trustworthy evaluation and reporting of clinical risk models"
+type: software
+authors:
+  - family-names: Islam
+    given-names: Ariful
+    affiliation: "International University of Business Agriculture and Technology (IUBAT)"
+    orcid: "https://orcid.org/0009-0003-0981-9522"
+version: 0.1.0
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/Ariful21m/TrustCard"
+url: "https://huggingface.co/spaces/Islamarif/TrustCard"
+keywords:
+  - clinical prediction model
+  - calibration
+  - external validation
+  - decision curve analysis
+  - conformal prediction
+  - model card

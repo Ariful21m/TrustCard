@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trustcard"
+version = "0.1.0"
+description = "Trustworthy clinical risk prediction: calibration, external validation, decision curves, conformal prediction, subgroup analysis and model cards."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ariful Islam", email = "arif122.maa@gmail.com" }]
+keywords = ["clinical prediction", "calibration", "external validation", "decision curve analysis",
+            "conformal prediction", "fairness", "model card", "heart disease"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Healthcare Industry",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = ["numpy>=1.22", "pandas>=1.4", "scikit-learn>=1.2", "matplotlib>=3.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+app = ["gradio>=4.40"]
+
+[project.scripts]
+trustcard = "trustcard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ariful21m/TrustCard"
+Demo = "https://huggingface.co/spaces/Islamarif/TrustCard"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+trustcard = ["data/*.csv", "data/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
