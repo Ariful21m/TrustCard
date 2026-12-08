@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+trustcard_study/
+trust_report*.html
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
