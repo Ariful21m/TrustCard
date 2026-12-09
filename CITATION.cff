@@ -2,13 +2,22 @@ cff-version: 1.2.0
 message: "If you use TrustCard in your research, please cite it as below."
 title: "TrustCard Clinical: trustworthy evaluation and reporting of clinical risk models"
 type: software
+abstract: >-
+  TrustCard Clinical is a Python package and web app for the trustworthy evaluation and reporting of
+  clinical risk models, following the TRIPOD+AI guideline. As a worked study, a heart disease risk
+  model is developed on the Cleveland Clinic data and validated untouched at three other hospitals of
+  the UCI Heart Disease data (Budapest, VA Long Beach and Zurich/Basel). The report covers
+  discrimination and calibration with confidence intervals, local recalibration, decision curve
+  analysis, conformal prediction sets and subgroup analysis. It is a research and teaching project,
+  not a medical device.
 authors:
   - family-names: Islam
     given-names: Ariful
     affiliation: "International University of Business Agriculture and Technology (IUBAT)"
     orcid: "https://orcid.org/0009-0003-0981-9522"
 version: 0.1.0
-date-released: "2026-12-08"
+date-released: "2026-12-09"
+doi: "10.5281/zenodo.25012424"
 license: MIT
 repository-code: "https://github.com/Ariful21m/TrustCard"
 url: "https://huggingface.co/spaces/Islamarif/TrustCard"

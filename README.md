@@ -5,6 +5,7 @@
 [![tests](https://github.com/Ariful21m/TrustCard/actions/workflows/tests.yml/badge.svg)](https://github.com/Ariful21m/TrustCard/actions/workflows/tests.yml)
 ![python](https://img.shields.io/badge/python-3.9%E2%80%933.13-blue)
 ![license](https://img.shields.io/badge/license-MIT-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25012424.svg)](https://doi.org/10.5281/zenodo.25012424)
 
 **Live app:** https://huggingface.co/spaces/Islamarif/TrustCard
 
@@ -174,7 +175,9 @@ UCI Heart Disease data (Janosi, Steinbrunn, Pfisterer and Detrano; https://doi.o
 
 ## Cite
 
-> Islam, A. (2026). *TrustCard Clinical: trustworthy evaluation and reporting of clinical risk models* (Version 0.1.0) [Computer software]. https://github.com/Ariful21m/TrustCard
+> Islam, A. (2026). *TrustCard Clinical: trustworthy evaluation and reporting of clinical risk models* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25012424
+
+The DOI always resolves to the latest version; each release also has its own DOI on Zenodo.
 
 ### References
 
